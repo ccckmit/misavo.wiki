@@ -1,4 +1,8 @@
-# Firebase Price
+# Firebase
+
+## Price
+
+* https://firebase.google.com/docs/firestore/pricing
 
 Reads, writes, and deletes
 You are charged for each document read, write, and delete that you perform with Cloud Firestore:
@@ -22,3 +26,6 @@ Free quota: 20,000 daily operations * 30 days = 600,000 operations
 Additional operations: $0.02 * (4,400,000 / 100,000) = $0.88
 Monthly total
 In this example, the total bill for Cloud Firestore is $166.72.
+
+# Full Text Search
+
