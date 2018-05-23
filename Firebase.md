@@ -4,6 +4,11 @@
 
 * [Google Maps API 定價與方案](https://developers.google.com/maps/pricing-and-plans/?hl=zh-tw#sup_1)
 
+每日免費地圖載入上限為 25,000 次。
+如果啟用計費功能，則每 1,000 次額外地圖載入收費 $0.50 美元，每日載入上限為 100,000 次。
+
+Google Maps Embed API	無限制的免費使用量。
+
 ## Price
 
 * https://firebase.google.com/pricing/#blaze-calculator
