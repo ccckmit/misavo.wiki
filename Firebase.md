@@ -4,6 +4,13 @@
 
 * https://firebase.google.com/pricing/#blaze-calculator
 
+* https://cloud.google.com/functions/quotas
+
+達到配額限制後會出現什麼情況
+如果某項函式耗盡了某種配給的資源，那麼在配額獲得補充或增加前，該函式都無法再使用該項資源。在這個情況下，在配額獲得補充或增加之前，您的函式可能無法正常運作。根據預設，當函式所需的資源超過配額，導致該函式無法運作時，系統會傳回 HTTP 500 錯誤代碼。
+
+如果所需配額超過本頁面所列預設值，您可以選擇提高上限，方法是前往 Cloud Functions 配額頁面，選取要修改的配額項目，接著點選 [編輯配額]。必要時，請根據畫面上的提示訊息提供您的使用者資訊，然後針對您選取的各項配額輸入新的上限。
+
 * https://firebase.google.com/docs/firestore/pricing
 
 Reads, writes, and deletes
