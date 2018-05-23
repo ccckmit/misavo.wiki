@@ -1,5 +1,9 @@
 # Firebase
 
+## Google Map Price
+
+* [Google Maps API 定價與方案](https://developers.google.com/maps/pricing-and-plans/?hl=zh-tw#sup_1)
+
 ## Price
 
 * https://firebase.google.com/pricing/#blaze-calculator
