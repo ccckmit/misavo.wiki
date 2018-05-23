@@ -2,6 +2,8 @@
 
 ## Price
 
+* https://firebase.google.com/pricing/#blaze-calculator
+
 * https://firebase.google.com/docs/firestore/pricing
 
 Reads, writes, and deletes
